@@ -1,0 +1,17 @@
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+    color: #26332a;
+    font-family: Arial, sans-serif;
+}
+
+button,
+input {
+    font: inherit;
+}

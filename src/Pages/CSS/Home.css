@@ -1,0 +1,294 @@
+.hero-outer {
+    min-height: clamp(500px, 42vw, 620px);
+    width: 100%;
+    padding: 64px clamp(6%, 8vw, 136px);
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.88) 34%, rgba(255, 255, 255, 0.28) 64%, rgba(255, 255, 255, 0.02) 100%),
+        url("/heroimag.png") center / cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.box-left {
+    width: min(68%, 860px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.box-left > p {
+    margin-bottom: 16px;
+    color: #176238;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.box-left > h1 {
+    max-width: 100%;
+    color: #0d3f2e;
+    font-size: clamp(42px, 5.3vw, 78px);
+    line-height: 1.04;
+    letter-spacing: -1.8px;
+}
+
+.box-left > h3 {
+    margin-top: 4px;
+    color: #176238;
+    font-size: clamp(54px, 6.2vw, 88px);
+    line-height: 1.05;
+    font-family: 'Playfair Display', serif;
+}
+
+.box-left > span {
+    max-width: 590px;
+    display: block;
+    margin-top: 20px;
+    color: #355b45;
+    font-size: clamp(17px, 1.5vw, 21px);
+    line-height: 1.6;
+    font-family: cursive;
+}
+
+.box-left > button {
+    margin-top: 24px;
+    padding: 12px 34px;
+    border: 0;
+    border-radius: 24px;
+    background-color: #176238;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.home-shop-button {
+    width: fit-content;
+    min-height: 52px;
+    margin-top: 32px;
+    padding: 0 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 24px;
+    background: #176238;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.home-shop-button:hover {
+    transform: translateY(-2px);
+    background: #0d3f2e;
+}
+
+.box-left > button:hover {
+    transform: translateY(-2px);
+    background-color: #0d3f2e;
+}
+
+.box-right {
+    width: 42%;
+}
+
+.home-outer {
+    width: 100%;
+    padding: 44px 5%;
+    background-color: #f7faf7;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.home-occasion-section {
+    padding-top: 54px;
+    background: #f7faf7;
+}
+
+.home-section-heading {
+    max-width: 1480px;
+    margin: 0 auto 32px;
+    padding: 0 5%;
+}
+
+.home-section-heading > p,
+.home-personalize > div > p {
+    margin-bottom: 7px;
+    color: #64806d;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.home-section-heading h2 {
+    color: #0d3f2e;
+    font-size: clamp(28px, 3.2vw, 38px);
+}
+
+.feature-card {
+    min-height: 190px;
+    padding: 24px 14px;
+    border: 1px solid #e6eee8;
+    background-color: #fff;
+    box-shadow: 0 4px 14px rgba(13, 63, 46, 0.06);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-decoration: none;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(13, 63, 46, 0.12);
+}
+
+.feature-card > p {
+    color: #176238;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.home-view-all {
+    width: fit-content;
+    margin: 36px auto 0;
+    display: flex;
+    gap: 7px;
+    color: #176238;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.home-view-all:hover {
+    text-decoration: underline;
+}
+
+.home-personalize {
+    padding: 76px 7%;
+    background: #f5ecd9;
+}
+
+.home-personalize > div {
+    max-width: 840px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.home-personalize h2 {
+    color: #173e32;
+    font-size: clamp(25px, 4vw, 38px);
+    line-height: 1.2;
+}
+
+.home-personalize span {
+    max-width: 680px;
+    margin: 17px auto 25px;
+    display: block;
+    color: #536158;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.home-personalize a {
+    display: inline-flex;
+    padding: 14px 28px;
+    border-radius: 22px;
+    background: #176238;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.home-outer > .feature-card > .card {
+    width: 76px;
+    height: 76px;
+    flex: 0 0 76px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: #eaf3ec;
+    color: #176238;
+    font-size: 34px;
+}
+
+@media (max-width: 900px) {
+    .home-outer {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .hero-outer {
+        min-height: 440px;
+        padding: 42px 6%;
+        background-position: 60% center;
+    }
+
+    .box-left {
+        width: min(75%, 720px);
+    }
+}
+
+@media (max-width: 560px) {
+    .hero-outer {
+        min-height: 430px;
+        padding: 38px 6%;
+        background:
+            linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.88) 65%, rgba(255, 255, 255, 0.48) 100%),
+            url("/heroimag.png") 66% center / cover no-repeat;
+    }
+
+    .box-left {
+        width: 100%;
+    }
+
+    .box-left > p {
+        font-size: 12px;
+    }
+
+    .box-left > h1 {
+        font-size: clamp(34px, 8.5vw, 46px);
+        letter-spacing: -1px;
+    }
+
+    .box-left > h3 {
+        font-size: clamp(42px, 12vw, 56px);
+    }
+
+    .box-left > span {
+        max-width: 100%;
+        margin-top: 15px;
+        font-size: 15px;
+    }
+
+    .home-shop-button {
+        min-height: 48px;
+        margin-top: 26px;
+        padding: 0 27px;
+        font-size: 15px;
+    }
+
+    .home-outer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 22px 5%;
+    }
+
+    .feature-card {
+        min-height: 158px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .feature-card,
+    .box-left > button,
+    .home-shop-button {
+        transition: none;
+    }
+}
